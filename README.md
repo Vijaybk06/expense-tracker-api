@@ -29,21 +29,21 @@ A **lightweight, production-ready REST API** for personal expense tracking built
 ## Features
 
 ### Core Functionality
-- ✅ **Add expenses** with automatic ID generation
-- ✅ **View all expenses** or filter by category (case-insensitive)
-- ✅ **Calculate totals** overall or per category
-- ✅ **Delete expenses** by ID with confirmation
-- ✅ **Health check** endpoint for monitoring
+- **Add expenses** with automatic ID generation
+-  **View all expenses** or filter by category (case-insensitive)
+-  **Calculate totals** overall or per category
+-  **Delete expenses** by ID with confirmation
+-  **Health check** endpoint for monitoring
 
 ### Production Quality
-- 📋 **Comprehensive Swagger/OpenAPI documentation** with examples for every endpoint
-- 🧪 **36 unit tests** covering happy paths, validation, and edge cases (100% passing)
-- 📝 **Professional docstrings** (Google style) on every function and class
-- 🔒 **Strong input validation** (Pydantic) and error handling (400/404/422/500)
-- 📊 **Structured logging** (INFO/WARNING/ERROR) for debugging and monitoring
-- 💾 **Graceful file handling** (missing, empty, corrupted JSON all fail-safe)
-- 🐍 **Full type hints** on all public functions
-- 📄 **MIT licensed** and GitHub-ready
+-  **Comprehensive Swagger/OpenAPI documentation** with examples for every endpoint
+-  **36 unit tests** covering happy paths, validation, and edge cases (100% passing)
+-  **Professional docstrings** (Google style) on every function and class
+-  **Strong input validation** (Pydantic) and error handling (400/404/422/500)
+-  **Structured logging** (INFO/WARNING/ERROR) for debugging and monitoring
+-  **Graceful file handling** (missing, empty, corrupted JSON all fail-safe)
+-  **Full type hints** on all public functions
+-  **MIT licensed** and GitHub-ready
 
 ---
 
@@ -656,4 +656,4 @@ For issues, questions, or suggestions:
 
 ---
 
-**Happy expense tracking!** 💰
+**Happy expense tracking!** 
